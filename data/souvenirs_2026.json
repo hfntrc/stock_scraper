@@ -1,10 +1,40 @@
 {
   "source": "股代網 gooddie.tw",
   "url": "https://www.gooddie.tw/stock/meeting/2026",
-  "updated_at": "2026-12-01 16:00:46",
+  "updated_at": "2026-12-02 21:31:25",
   "year": 2026,
   "total": 783,
   "data": [
+    {
+      "stock_code": "8436",
+      "company": "大江",
+      "souvenir": "大江精選福袋 (藻油)",
+      "latest_buy_date": "2026/04/22",
+      "proxy_deadline": "",
+      "meeting_date": "2026/06/23",
+      "meeting_type": "常會",
+      "is_evote": true,
+      "evote_start": "2026/05/23",
+      "evote_end": "2026/06/20",
+      "agent": "富邦綜合證券(股)公司股務代理部",
+      "agent_phone": "(02)2361-1300",
+      "market": ""
+    },
+    {
+      "stock_code": "3526",
+      "company": "凡甲",
+      "souvenir": "蜂王洋甘菊舒緩潤膚皂兩入盒",
+      "latest_buy_date": "2026/11/13",
+      "proxy_deadline": "",
+      "meeting_date": "2026/12/17",
+      "meeting_type": "臨時",
+      "is_evote": true,
+      "evote_start": "2026/12/02",
+      "evote_end": "2026/12/14",
+      "agent": "元大證券(股)公司股務代理部",
+      "agent_phone": "02-25865859",
+      "market": ""
+    },
     {
       "stock_code": "3349",
       "company": "寶德",
@@ -93,21 +123,6 @@
       "evote_end": "2026/11/28",
       "agent": "福邦證券(股)公司",
       "agent_phone": "(02)2371-1658",
-      "market": ""
-    },
-    {
-      "stock_code": "3526",
-      "company": "凡甲",
-      "souvenir": "蜂王洋甘菊舒緩潤膚皂兩入盒",
-      "latest_buy_date": "2026/11/13",
-      "proxy_deadline": "",
-      "meeting_date": "2026/12/17",
-      "meeting_type": "臨時",
-      "is_evote": true,
-      "evote_start": "2026/12/02",
-      "evote_end": "2026/12/14",
-      "agent": "元大證券(股)公司股務代理部",
-      "agent_phone": "02-25865859",
       "market": ""
     },
     {
@@ -2913,21 +2928,6 @@
       "evote_end": "2026/06/20",
       "agent": "永豐金證券(股)公司股務代理部",
       "agent_phone": "(02)2381-6288",
-      "market": ""
-    },
-    {
-      "stock_code": "8436",
-      "company": "大江",
-      "souvenir": "大江精選福袋 (藻油)",
-      "latest_buy_date": "2026/04/22",
-      "proxy_deadline": "",
-      "meeting_date": "2026/06/23",
-      "meeting_type": "常會",
-      "is_evote": true,
-      "evote_start": "2026/05/23",
-      "evote_end": "2026/06/20",
-      "agent": "富邦綜合證券(股)公司股務代理部",
-      "agent_phone": "(02)2361-1300",
       "market": ""
     },
     {
