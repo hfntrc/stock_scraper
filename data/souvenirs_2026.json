@@ -1,25 +1,10 @@
 {
   "source": "股代網 gooddie.tw",
   "url": "https://www.gooddie.tw/stock/meeting/2026",
-  "updated_at": "2026-12-06 07:27:44",
+  "updated_at": "2026-12-07 08:01:57",
   "year": 2026,
   "total": 783,
   "data": [
-    {
-      "stock_code": "3526",
-      "company": "凡甲",
-      "souvenir": "蜂王洋甘菊舒緩潤膚皂兩入盒",
-      "latest_buy_date": "2026/11/13",
-      "proxy_deadline": "",
-      "meeting_date": "2026/12/17",
-      "meeting_type": "臨時",
-      "is_evote": true,
-      "evote_start": "2026/12/02",
-      "evote_end": "2026/12/14",
-      "agent": "元大證券(股)公司股務代理部",
-      "agent_phone": "02-25865859",
-      "market": ""
-    },
     {
       "stock_code": "1558",
       "company": "伸興",
@@ -33,6 +18,21 @@
       "evote_end": "2026/12/21",
       "agent": "永豐金證券股份有限公司",
       "agent_phone": "(02)23816288",
+      "market": ""
+    },
+    {
+      "stock_code": "3526",
+      "company": "凡甲",
+      "souvenir": "蜂王洋甘菊舒緩潤膚皂兩入盒",
+      "latest_buy_date": "2026/11/13",
+      "proxy_deadline": "",
+      "meeting_date": "2026/12/17",
+      "meeting_type": "臨時",
+      "is_evote": true,
+      "evote_start": "2026/12/02",
+      "evote_end": "2026/12/14",
+      "agent": "元大證券(股)公司股務代理部",
+      "agent_phone": "02-25865859",
       "market": ""
     },
     {
