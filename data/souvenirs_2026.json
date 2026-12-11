@@ -1,10 +1,25 @@
 {
   "source": "股代網 gooddie.tw",
   "url": "https://www.gooddie.tw/stock/meeting/2026",
-  "updated_at": "2026-12-10 14:25:37",
+  "updated_at": "2026-12-11 14:59:38",
   "year": 2026,
   "total": 783,
   "data": [
+    {
+      "stock_code": "1449",
+      "company": "佳和",
+      "souvenir": "佳和口罩或等值商品",
+      "latest_buy_date": "2026/11/26",
+      "proxy_deadline": "",
+      "meeting_date": "2026/12/30",
+      "meeting_type": "臨時",
+      "is_evote": true,
+      "evote_start": "2026/12/15",
+      "evote_end": "2026/12/27",
+      "agent": "群益金鼎證券股份有限公司",
+      "agent_phone": "(02)27023999",
+      "market": ""
+    },
     {
       "stock_code": "4563",
       "company": "百德",
@@ -138,21 +153,6 @@
       "evote_end": "2026/11/28",
       "agent": "福邦證券(股)公司",
       "agent_phone": "(02)2371-1658",
-      "market": ""
-    },
-    {
-      "stock_code": "1449",
-      "company": "佳和",
-      "souvenir": "佳和口罩或等值商品",
-      "latest_buy_date": "2026/11/26",
-      "proxy_deadline": "",
-      "meeting_date": "2026/12/30",
-      "meeting_type": "臨時",
-      "is_evote": true,
-      "evote_start": "2026/12/15",
-      "evote_end": "2026/12/27",
-      "agent": "群益金鼎證券股份有限公司",
-      "agent_phone": "(02)27023999",
       "market": ""
     },
     {
@@ -4628,7 +4628,7 @@
     {
       "stock_code": "1734",
       "company": "杏輝",
-      "souvenir": "茯苓善補B群膠囊20粒/瓶(若發放完畢，以等值商品替代)",
+      "souvenir": "茯苓善補B群膠囊20粒/瓶",
       "latest_buy_date": "2026/04/15",
       "proxy_deadline": "",
       "meeting_date": "2026/06/16",
