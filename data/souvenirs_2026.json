@@ -1,7 +1,7 @@
 {
   "source": "股代網 gooddie.tw",
   "url": "https://www.gooddie.tw/stock/meeting/2026",
-  "updated_at": "2026-12-24 05:59:47",
+  "updated_at": "2026-12-25 05:56:26",
   "year": 2026,
   "total": 783,
   "data": [
@@ -2138,7 +2138,7 @@
     {
       "stock_code": "1503",
       "company": "士電",
-      "souvenir": "充電式六段多功能手電筒(紀念品數量如有不足時，以等值商品替代)",
+      "souvenir": "充電式六段多功能手電筒",
       "latest_buy_date": "2026/04/15",
       "proxy_deadline": "",
       "meeting_date": "2026/06/17",
